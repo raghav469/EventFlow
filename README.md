@@ -80,8 +80,8 @@ npm run dev    # Starts Vite dev server on http://localhost:5173
 
 ## Production Deployment (Vercel)
 
-- In the server Vercel project, set `CLIENT_URL` to `https://eventflow-web-xi.vercel.app` (include any additional frontend origins as a comma-separated list).
-- In the client Vercel project, set `VITE_API_URL` to `https://eventflow-api-one.vercel.app/api`.
+- In the server Vercel project, set `CLIENT_URL` to `https://eventflow-client-chi.vercel.app` (include any additional frontend origins as a comma-separated list).
+- In the client Vercel project, set `VITE_API_URL` to `https://event-flow-kappa-ten.vercel.app/api`.
 - Set the server's `MONGO_URI` and `JWT_SECRET` in Vercel environment variables, then redeploy both projects after changing environment variables.
 
 ---

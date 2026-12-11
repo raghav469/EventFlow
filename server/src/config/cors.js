@@ -1,6 +1,7 @@
 const DEFAULT_ALLOWED_ORIGINS = [
   'http://localhost:5173',
   'https://eventflow-web-xi.vercel.app',
+  'https://eventflow-client-chi.vercel.app',
 ];
 
 function getAllowedOrigins() {
